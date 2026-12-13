@@ -1,0 +1,140 @@
+# ESPHome firmware of the arcade cabinet board.
+# Copy of the configuration running on the cabinet in December 2026; secrets and network
+# address removed.
+esphome:
+  name: rom_dk
+esp8266:
+  board: nodemcuv2
+
+wifi:
+  ssid: !secret ssid
+  password: !secret wifi_pwd
+
+  # Enable fallback hotspot (captive portal) in case wifi connection fails
+  ap:
+    ssid: "DK Cabinet"
+    password: !secret web_password
+
+  # Optional fixed address
+  # manual_ip:
+  #   static_ip: 192.168.x.x
+  #   gateway: 192.168.x.1
+  #   subnet: 255.255.255.0
+
+captive_portal:
+
+# Enable logging
+logger:
+  level: VERBOSE #makes uart stream available in esphome logstream
+  baud_rate: 0 #disable logging over uart
+
+uart:
+  id: uart_bus
+  tx_pin: TX
+  rx_pin: RX
+  baud_rate: 9600
+  debug:
+    direction: RX
+    dummy_receiver: true
+    after:
+      delimiter: "\r\n"
+    sequence:
+      - lambda: |-
+          UARTDebug::log_string(direction, bytes);  //Still log the data
+          std::string str(bytes.begin(), bytes.end());
+          id(uart_readline).publish_state(str.c_str());
+
+# Enable Home Assistant API
+api:
+  encryption:
+    key: !secret api_key
+
+ota:
+  - platform: esphome
+    password: !secret web_password
+
+web_server:
+  port: 80
+  ota: false
+  auth:
+    type: digest
+    username: !secret web_username
+    password: !secret web_password
+  version: 3
+  js_include: rom_art.js
+  sorting_groups:
+    - id: group_main
+      name: "Cabinet"
+      sorting_weight: 10
+    - id: group_env
+      name: "Game"
+      sorting_weight: 20
+    - id: group_diag
+      name: "Diagnostics"
+      sorting_weight: 90
+
+button:
+  - platform: restart
+    name: "Restart"
+    web_server:
+      sorting_group_id: group_diag
+      sorting_weight: 90
+
+sensor:
+  - platform: wifi_signal
+    name: "rom_dk WiFi Signal Sensor"
+    web_server:
+      sorting_group_id: group_diag
+      sorting_weight: 10
+    update_interval: 60s
+  - platform: uptime
+    name: "rom_dk Uptime Sensor"
+    web_server:
+      sorting_group_id: group_diag
+      sorting_weight: 20
+
+binary_sensor:
+  - platform: homeassistant
+    name: "Donkey Kong On"
+    web_server:
+      sorting_group_id: group_main
+      sorting_weight: 10
+    id: dk_on
+    entity_id: binary_sensor.dk_poweron
+    internal: yes
+  - platform: status
+    name: "rom_dk Status Sensor"
+    web_server:
+      sorting_group_id: group_diag
+      sorting_weight: 30
+
+text_sensor:
+  - platform: template
+
+    id: "uart_readline"
+
+  - platform: template
+    name: "Rom Donkey Kong"
+    web_server:
+      sorting_group_id: group_env
+      sorting_weight: 10
+    lambda: |-
+      if (id(dk_on).state) {
+        std::string aaa=id(uart_readline).state;
+        return {aaa.substr(aaa.find(';')+1)};
+      } else {
+        return {"rom_selection"};
+      }
+
+  - platform: template
+    name: "Pic Donkey Kong"
+    web_server:
+      sorting_group_id: group_env
+      sorting_weight: 20
+    lambda: |-
+      if (id(dk_on).state) {
+        std::string aaa=id(uart_readline).state;
+        return {aaa.substr(0,aaa.find(';'))};
+      } else {
+        return {"nothing_ingame"};
+      }

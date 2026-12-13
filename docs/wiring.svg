@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1123 794" width="1123" height="794" font-family="Verdana, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1123" height="794" rx="0" fill="#fff" stroke="none" stroke-width="1" />
+<rect x="14" y="14" width="1095" height="766" rx="0" fill="none" stroke="#8b1a1a" stroke-width="1" />
+<rect x="28" y="28" width="1067" height="738" rx="0" fill="none" stroke="#8b1a1a" stroke-width="1" />
+<text x="134.7" y="25" font-size="9" fill="#8b1a1a" text-anchor="middle" font-weight="normal" >1</text>
+<text x="134.7" y="777" font-size="9" fill="#8b1a1a" text-anchor="middle" font-weight="normal" >1</text>
+<line x1="241.4" y1="14" x2="241.4" y2="28" stroke="#8b1a1a" stroke-width="1" />
+<line x1="241.4" y1="766" x2="241.4" y2="780" stroke="#8b1a1a" stroke-width="1" />
+<text x="348.1" y="25" font-size="9" fill="#8b1a1a" text-anchor="middle" font-weight="normal" >2</text>
+<text x="348.1" y="777" font-size="9" fill="#8b1a1a" text-anchor="middle" font-weight="normal" >2</text>
+<line x1="454.8" y1="14" x2="454.8" y2="28" stroke="#8b1a1a" stroke-width="1" />
+<line x1="454.8" y1="766" x2="454.8" y2="780" stroke="#8b1a1a" stroke-width="1" />
+<text x="561.5" y="25" font-size="9" fill="#8b1a1a" text-anchor="middle" font-weight="normal" >3</text>
+<text x="561.5" y="777" font-size="9" fill="#8b1a1a" text-anchor="middle" font-weight="normal" >3</text>
+<line x1="668.2" y1="14" x2="668.2" y2="28" stroke="#8b1a1a" stroke-width="1" />
+<line x1="668.2" y1="766" x2="668.2" y2="780" stroke="#8b1a1a" stroke-width="1" />
+<text x="774.9000000000001" y="25" font-size="9" fill="#8b1a1a" text-anchor="middle" font-weight="normal" >4</text>
+<text x="774.9000000000001" y="777" font-size="9" fill="#8b1a1a" text-anchor="middle" font-weight="normal" >4</text>
+<line x1="881.6" y1="14" x2="881.6" y2="28" stroke="#8b1a1a" stroke-width="1" />
+<line x1="881.6" y1="766" x2="881.6" y2="780" stroke="#8b1a1a" stroke-width="1" />
+<text x="988.3000000000001" y="25" font-size="9" fill="#8b1a1a" text-anchor="middle" font-weight="normal" >5</text>
+<text x="988.3000000000001" y="777" font-size="9" fill="#8b1a1a" text-anchor="middle" font-weight="normal" >5</text>
+<line x1="1095.0" y1="14" x2="1095.0" y2="28" stroke="#8b1a1a" stroke-width="1" />
+<line x1="1095.0" y1="766" x2="1095.0" y2="780" stroke="#8b1a1a" stroke-width="1" />
+<text x="21" y="120.25" font-size="9" fill="#8b1a1a" text-anchor="middle" font-weight="normal" >A</text>
+<text x="1102" y="120.25" font-size="9" fill="#8b1a1a" text-anchor="middle" font-weight="normal" >A</text>
+<line x1="14" y1="212.5" x2="28" y2="212.5" stroke="#8b1a1a" stroke-width="1" />
+<line x1="1095" y1="212.5" x2="1109" y2="212.5" stroke="#8b1a1a" stroke-width="1" />
+<text x="21" y="304.75" font-size="9" fill="#8b1a1a" text-anchor="middle" font-weight="normal" >B</text>
+<text x="1102" y="304.75" font-size="9" fill="#8b1a1a" text-anchor="middle" font-weight="normal" >B</text>
+<line x1="14" y1="397.0" x2="28" y2="397.0" stroke="#8b1a1a" stroke-width="1" />
+<line x1="1095" y1="397.0" x2="1109" y2="397.0" stroke="#8b1a1a" stroke-width="1" />
+<text x="21" y="489.25" font-size="9" fill="#8b1a1a" text-anchor="middle" font-weight="normal" >C</text>
+<text x="1102" y="489.25" font-size="9" fill="#8b1a1a" text-anchor="middle" font-weight="normal" >C</text>
+<line x1="14" y1="581.5" x2="28" y2="581.5" stroke="#8b1a1a" stroke-width="1" />
+<line x1="1095" y1="581.5" x2="1109" y2="581.5" stroke="#8b1a1a" stroke-width="1" />
+<text x="21" y="673.75" font-size="9" fill="#8b1a1a" text-anchor="middle" font-weight="normal" >D</text>
+<text x="1102" y="673.75" font-size="9" fill="#8b1a1a" text-anchor="middle" font-weight="normal" >D</text>
+<text x="561.5" y="112" font-size="52" fill="#000" text-anchor="middle" font-weight="bold" >DONKEY KONG CABINET</text>
+<rect x="96" y="250" width="250" height="300" rx="8" fill="#2b2f36" stroke="#000" stroke-width="2" />
+<rect x="120" y="275" width="200" height="26" rx="3" fill="#1a1d22" stroke="#555" stroke-width="1" />
+<rect x="120" y="310" width="200" height="26" rx="3" fill="#1a1d22" stroke="#555" stroke-width="1" />
+<circle cx="221" cy="385" r="22" fill="#c9ccd1" stroke="#555" stroke-width="3"/>
+<text x="221" y="440" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold" >CABINET PC</text>
+<text x="221" y="462" font-size="11" fill="#fff" text-anchor="middle" font-weight="normal" >runs the games</text>
+<rect x="320" y="480" width="26" height="40" rx="2" fill="#c9ccd1" stroke="#555" stroke-width="1" />
+<text x="312" y="505" font-size="11" fill="#fff" text-anchor="end" font-weight="bold" >USB</text>
+<rect x="720" y="205" width="220" height="400" rx="6" fill="#1c1c22" stroke="#000" stroke-width="2" />
+<rect x="780" y="212" width="100" height="130" rx="0" fill="#14213d" stroke="#444" stroke-width="1" />
+<path d="M790 236 V220 H804 V236 H818 V220 H832 V236 H846 V220 H860 V236 H870" fill="none" stroke="#c9a227" stroke-width="3"/>
+<rect x="792" y="246" width="76" height="88" rx="3" fill="#c3c7cc" stroke="#777" stroke-width="1" />
+<text x="830" y="288" font-size="12" fill="#000" text-anchor="middle" font-weight="bold" >ESP-12E</text>
+<text x="830" y="304" font-size="10" fill="#000" text-anchor="middle" font-weight="normal" >ESP8266</text>
+<circle cx="735" cy="250" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<circle cx="925" cy="250" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<text x="745" y="254" font-size="9" fill="#fff" text-anchor="start" font-weight="bold" >A0</text>
+<text x="915" y="254" font-size="9" fill="#fff" text-anchor="end" font-weight="bold" >D0</text>
+<circle cx="735" cy="271" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<circle cx="925" cy="271" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<text x="745" y="275" font-size="9" fill="#fff" text-anchor="start" font-weight="bold" >G</text>
+<text x="915" y="275" font-size="9" fill="#fff" text-anchor="end" font-weight="bold" >D1</text>
+<circle cx="735" cy="292" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<circle cx="925" cy="292" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<text x="745" y="296" font-size="9" fill="#fff" text-anchor="start" font-weight="bold" >VU</text>
+<text x="915" y="296" font-size="9" fill="#fff" text-anchor="end" font-weight="bold" >D2</text>
+<circle cx="735" cy="313" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<circle cx="925" cy="313" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<text x="745" y="317" font-size="9" fill="#fff" text-anchor="start" font-weight="bold" >S3</text>
+<text x="915" y="317" font-size="9" fill="#fff" text-anchor="end" font-weight="bold" >D3</text>
+<circle cx="735" cy="334" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<circle cx="925" cy="334" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<text x="745" y="338" font-size="9" fill="#fff" text-anchor="start" font-weight="bold" >S2</text>
+<text x="915" y="338" font-size="9" fill="#fff" text-anchor="end" font-weight="bold" >D4</text>
+<circle cx="735" cy="355" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<circle cx="925" cy="355" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<text x="745" y="359" font-size="9" fill="#fff" text-anchor="start" font-weight="bold" >S1</text>
+<text x="915" y="359" font-size="9" fill="#fff" text-anchor="end" font-weight="bold" >3V3</text>
+<circle cx="735" cy="376" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<circle cx="925" cy="376" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<text x="745" y="380" font-size="9" fill="#fff" text-anchor="start" font-weight="bold" >SC</text>
+<text x="915" y="380" font-size="9" fill="#fff" text-anchor="end" font-weight="bold" >GND</text>
+<circle cx="735" cy="397" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<circle cx="925" cy="397" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<text x="745" y="401" font-size="9" fill="#fff" text-anchor="start" font-weight="bold" >S0</text>
+<text x="915" y="401" font-size="9" fill="#fff" text-anchor="end" font-weight="bold" >D5</text>
+<circle cx="735" cy="418" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<circle cx="925" cy="418" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<text x="745" y="422" font-size="9" fill="#fff" text-anchor="start" font-weight="bold" >SK</text>
+<text x="915" y="422" font-size="9" fill="#fff" text-anchor="end" font-weight="bold" >D6</text>
+<circle cx="735" cy="439" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<circle cx="925" cy="439" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<text x="745" y="443" font-size="9" fill="#fff" text-anchor="start" font-weight="bold" >GND</text>
+<text x="915" y="443" font-size="9" fill="#fff" text-anchor="end" font-weight="bold" >D7</text>
+<circle cx="735" cy="460" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<circle cx="925" cy="460" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<text x="745" y="464" font-size="9" fill="#fff" text-anchor="start" font-weight="bold" >3V3</text>
+<text x="915" y="464" font-size="9" fill="#fff" text-anchor="end" font-weight="bold" >D8</text>
+<circle cx="735" cy="481" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<circle cx="925" cy="481" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<text x="745" y="485" font-size="9" fill="#fff" text-anchor="start" font-weight="bold" >EN</text>
+<text x="915" y="485" font-size="9" fill="#fff" text-anchor="end" font-weight="bold" >RX</text>
+<circle cx="735" cy="502" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<circle cx="925" cy="502" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<text x="745" y="506" font-size="9" fill="#fff" text-anchor="start" font-weight="bold" >RST</text>
+<text x="915" y="506" font-size="9" fill="#fff" text-anchor="end" font-weight="bold" >TX</text>
+<circle cx="735" cy="523" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<circle cx="925" cy="523" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<text x="745" y="527" font-size="9" fill="#fff" text-anchor="start" font-weight="bold" >GND</text>
+<text x="915" y="527" font-size="9" fill="#fff" text-anchor="end" font-weight="bold" >GND</text>
+<circle cx="735" cy="544" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<circle cx="925" cy="544" r="5" fill="#d4af37" stroke="none" stroke-width="1"/>
+<text x="745" y="548" font-size="9" fill="#fff" text-anchor="start" font-weight="bold" >VIN</text>
+<text x="915" y="548" font-size="9" fill="#fff" text-anchor="end" font-weight="bold" >3V3</text>
+<rect x="805" y="585" width="50" height="30" rx="3" fill="#c9ccd1" stroke="#666" stroke-width="1" />
+<text x="830" y="190" font-size="13" fill="#000" text-anchor="middle" font-weight="bold" >NodeMCU V3 LoLin (ESP8266)</text>
+<rect x="440" y="250" width="215" height="132" rx="8" fill="#f4f4f4" stroke="#555" stroke-width="2" />
+<text x="455" y="276" font-size="14" fill="#000" text-anchor="start" font-weight="bold" >WiFi</text>
+<text x="455" y="300" font-size="12" fill="#000" text-anchor="start" font-weight="normal" >Home Assistant</text>
+<text x="455" y="319" font-size="12" fill="#000" text-anchor="start" font-weight="normal" >gets the running game</text>
+<text x="455" y="338" font-size="12" fill="#000" text-anchor="start" font-weight="normal" >web page with the</text>
+<text x="455" y="357" font-size="12" fill="#000" text-anchor="start" font-weight="normal" >game artwork</text>
+<path d="M672 302 A14 14 0 0 1 672 330" fill="none" stroke="#1565ff" stroke-width="3"/>
+<path d="M672 290 A26 26 0 0 1 672 342" fill="none" stroke="#1565ff" stroke-width="3"/>
+<path d="M672 278 A38 38 0 0 1 672 354" fill="none" stroke="#1565ff" stroke-width="3"/>
+<rect x="96" y="620" width="44" height="70" rx="3" fill="#2f9e44" stroke="#14532d" stroke-width="2" />
+<text x="118" y="710" font-size="12" fill="#000" text-anchor="middle" font-weight="bold" >MAINS 230 V AC</text>
+<rect x="220" y="615" width="110" height="80" rx="12" fill="#f4f4f4" stroke="#555" stroke-width="2" />
+<circle cx="275" cy="645" r="16" fill="#ddd" stroke="#555" stroke-width="2"/>
+<circle cx="269" cy="645" r="3" fill="#333" stroke="none" stroke-width="1"/>
+<circle cx="281" cy="645" r="3" fill="#333" stroke="none" stroke-width="1"/>
+<text x="275" y="684" font-size="11" fill="#000" text-anchor="middle" font-weight="bold" >Shelly Plug S</text>
+<polyline points="140,655 220,655" fill="none" stroke="#7a4419" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="140" cy="655" r="5" fill="#7a4419" stroke="none" stroke-width="1"/>
+<circle cx="220" cy="655" r="5" fill="#7a4419" stroke="none" stroke-width="1"/>
+<polyline points="275,615 275,550" fill="none" stroke="#7a4419" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="275" cy="615" r="5" fill="#7a4419" stroke="none" stroke-width="1"/>
+<circle cx="275" cy="550" r="5" fill="#7a4419" stroke="none" stroke-width="1"/>
+<text x="345" y="648" font-size="11" fill="#000" text-anchor="start" font-weight="bold" >switched by Home Assistant</text>
+<text x="345" y="664" font-size="11" fill="#000" text-anchor="start" font-weight="normal" >it powers the whole cabinet</text>
+<polyline points="346,500 545,500 545,660 830,660 830,615" fill="none" stroke="#1565ff" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="346" cy="500" r="5" fill="#1565ff" stroke="none" stroke-width="1"/>
+<circle cx="830" cy="615" r="5" fill="#1565ff" stroke="none" stroke-width="1"/>
+<text x="560" y="650" font-size="13" fill="#000" text-anchor="start" font-weight="bold" >USB cable: power and serial data</text>
+<text x="560" y="684" font-size="11" fill="#000" text-anchor="start" font-weight="normal" >9600 baud, one line per game: rom;title + CR LF</text>
+<rect x="780" y="708" width="315" height="58" rx="0" fill="none" stroke="#8b1a1a" stroke-width="1" />
+<line x1="780" y1="732" x2="1095" y2="732" stroke="#8b1a1a" stroke-width="1" />
+<line x1="780" y1="749" x2="1095" y2="749" stroke="#8b1a1a" stroke-width="1" />
+<line x1="1030" y1="708" x2="1030" y2="766" stroke="#8b1a1a" stroke-width="1" />
+<text x="788" y="724" font-size="9" fill="#8b1a1a" text-anchor="start" font-weight="normal" >TITLE:</text>
+<text x="925" y="725" font-size="13" fill="#000" text-anchor="middle" font-weight="bold" >DONKEY KONG CABINET</text>
+<text x="1038" y="724" font-size="10" fill="#1414d8" text-anchor="start" font-weight="normal" >REV: 1.0</text>
+<text x="788" y="744" font-size="10" fill="#000" text-anchor="start" font-weight="normal" >Project: github.com/Boogs77</text>
+<text x="1038" y="744" font-size="10" fill="#000" text-anchor="start" font-weight="normal" >Sheet: 1/1</text>
+<text x="788" y="761" font-size="10" fill="#000" text-anchor="start" font-weight="normal" >Date: 2026-12-13</text>
+<text x="900" y="761" font-size="10" fill="#000" text-anchor="start" font-weight="normal" >Drawn by: Boogs77</text>
+</svg>
